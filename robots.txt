@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://exulansis11.github.io/dra-leandra-chaves/sitemap.xml
